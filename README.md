@@ -132,7 +132,8 @@ except this:  ⭐  ← star a repo, it feeds the void.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=VinayakMoudgill&theme=radical&hide_border=true&background=0D0D0D&ring=8B00FF&fire=FF0055&currStreakLabel=FF0055&sideLabels=E0E0E0&dates=777777" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VinayakMoudgill&bg_color=0D0D0D&color=FF0055&line=8B00FF&point=FFFFFF&area=true&area_color=8B00FF&hide_border=true&custom_title=heartbeat%20(irregular)" />
+<img width="100%" alt="heartbeat (irregular)" src="https://ghchart.rshah.org/8B00FF/VinayakMoudgill" />
+<br/><sub><i>heartbeat (irregular)</i></sub>
 
 </div>
 
